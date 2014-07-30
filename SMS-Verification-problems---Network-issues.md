@@ -5,5 +5,7 @@
 
 # SMS not getting delivered
 
+- AT&T in New York, no SMS, have had to reregister multiple times via phone call.
+
 ##Belgium
 - [ELLO](http://www.ello-mobile.be/fr.aspx)

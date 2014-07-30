@@ -12,6 +12,7 @@
 - AT&T in New York, no SMS, have had to reregister multiple times via phone call.
 - AT&T in San Francisco, no SMS
 - AT&T in Scottsdale/Phoenix, no SMS, all registrations via phone call.
+- Comcast in DC, no SMS, no phone call. Registration page in app doesn't come back up to try again.
 
 ## Egypt
 - Vodafone - no SMS (or phone calls).

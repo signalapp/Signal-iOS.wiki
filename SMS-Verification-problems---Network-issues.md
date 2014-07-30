@@ -10,6 +10,7 @@
 
 ## US
 - AT&T in New York, no SMS, have had to reregister multiple times via phone call.
+- AT&T in San Francisco, no SMS
 
 ## Egypt
 - Vodafone - no SMS (or phone calls).

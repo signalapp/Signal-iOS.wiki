@@ -8,6 +8,9 @@
 ##Belgium
 - [ELLO](http://www.ello-mobile.be/fr.aspx)
 
+##Brazil
+- No SMS or phone calls.
+
 ## US
 - AT&T in New York, no SMS, have had to reregister multiple times via phone call.
 - AT&T in San Francisco, no SMS

@@ -7,6 +7,7 @@
 
 ##Belgium
 - [ELLO](http://www.ello-mobile.be/fr.aspx)
+- Telenet
 
 ##Brazil
 - No SMS or phone calls.

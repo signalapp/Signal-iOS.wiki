@@ -18,6 +18,7 @@
 - AT&T in Berkeley, no SMS, phone call worked
 - AT&T in Scottsdale/Phoenix, no SMS, all registrations via phone call.
 - Comcast in DC, no SMS, no phone call. Registration page in app doesn't come back up to try again.
+- Verizon in CO, receive SMS and phone calls but codes will not go through to verify registration
 
 ## Egypt
 - Vodafone - no SMS (or phone calls).

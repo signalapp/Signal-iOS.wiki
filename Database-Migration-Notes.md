@@ -6,7 +6,7 @@ In TextSecure-iOS we currently use [use FMDB on top of SQLCipher](https://github
 Migration code exists in `performUpdateCheck`. We can use this same location to check for a migration. Migration is done by `VersionMigrations` which historically already has migrated the preference/plist->NSUserDefaults. "Preferences were stored in both a preference file and a plist in the documents folder, as a temporary measure, we are going to move all the preferences to the NSUserDefaults preference store, those will be migrated to a SQLCipher-backed database".
 
 ## Overview of areas using NSUserDefaults storage in Signal pre-migration 
-`VersionMigrations` can be used to migrate.
+`VersionMigrations` can be used to migrate. Not all things should be migrated; there is still a place for `NSUserDefaults` for preferences (so that we can use Apple's native preference UI in Settings.app and it makes sense for these methods to remain). Things that will stay in `NSUserDefaults` will be highlighted here.
 ###Classes/Methods:
 `ContactsManager`
 * favorite contacts
@@ -22,6 +22,15 @@ Migration code exists in `performUpdateCheck`. We can use this same location to 
 `PreferencesUtil`
 * last ran version
 * set and get current version
+* get saved phone number directory
+* get cached or default desired buffer depth
+* get fresh install tutorials enabled
+* get contact images enabled
+* get autocorrect enabled
+* get log history enabled 
+* get logging is enabled
+* get screen security is enabled
+* get encountered revoke push permission
 
 `PropertyListPreferences` (`NSUserDefaults` utility methods)
 * clear (`removePersistentDomainForName:appName`)

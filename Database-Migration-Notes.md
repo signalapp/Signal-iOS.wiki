@@ -10,10 +10,10 @@ Migration code exists in `performUpdateCheck`. We can use this same location to 
 `ContactsManager`
 * favorite contacts
 * known users:
-** is known user store initialized
-** loading known users
-** saving known users
-** clearing known users
+* * is known user store initialized
+* * loading known users
+* * saving known users
+* * clearing known users
 `Environment`
 `PreferencesUtil`
 `RecentCallManager`

@@ -5,15 +5,16 @@ In TextSecure-iOS we currently use [use FMDB on top of SQLCipher](https://github
 
 Migration code exists in `performUpdateCheck`. We can use this same location to check for a migration. Migration is done by `VersionMigrations`.
 
-## Overview of areas using NSUserDefaults storage in Signal pre-migration `VersionMigrations` can be used to migrate.
+## Overview of areas using NSUserDefaults storage in Signal pre-migration 
+`VersionMigrations` can be used to migrate.
 ###Items:
 `ContactsManager`
 * favorite contacts
 * known users:
-* * is known user store initialized
-* * loading known users
-* * saving known users
-* * clearing known users
+..* is known user store initialized
+..* loading known users
+..* saving known users
+..* clearing known users
 `Environment`
 `PreferencesUtil`
 `RecentCallManager`

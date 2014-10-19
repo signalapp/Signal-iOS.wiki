@@ -25,3 +25,7 @@
 
 ## Netherlands
 - Able to call from a T-Mobile Iphone to a KPN Iphone5, but unable to call from KPN to T-mobile. KPN phone gives warning "Nummer niet gerigistreerd bij Signal of R..."
+
+## Oman ##
+- Oman Mobile - no calls or phone calls
+- Nawras - connection to registration server times out

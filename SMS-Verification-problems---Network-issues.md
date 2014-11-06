@@ -33,3 +33,6 @@
 ## India
 - AirTel - No activation SMS, calls work fine.
 - Idea - No activation SMS, calls work fine.
+
+## Slovakia
+- o2 - no SMS or phone calls.

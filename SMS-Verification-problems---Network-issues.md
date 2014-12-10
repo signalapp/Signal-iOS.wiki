@@ -36,3 +36,4 @@
 
 ## Slovakia
 - o2 - no SMS or phone calls.
+- T-Mobile - no SMS or phone calls.

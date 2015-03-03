@@ -46,7 +46,7 @@ While no messaging solution can keep you perfectly safe in the event of a full d
 
 ## Are there any plans to support iOS 7?
 
-No, unfortunately that's not possible. Signal uses APIs that were first introduced in iOS 8 and that are not available in earlier releases. Furthermore, iOS 7 is no longer being supported by Apple at all, and it contains several serious security vulnerabilities. Users are encouraged to upgrade to the latest version of iOS, if possible.
+No, unfortunately that's not possible. Signal uses APIs that were first introduced in iOS 8 and that are not available in earlier releases. Furthermore, iOS 7 is no longer being supported by Apple at all, and it contains several serious security vulnerabilities. Users are encouraged to upgrade to the latest version of iOS, if they can.
 
 ## I don't get an SMS verification code, what should I do?
 

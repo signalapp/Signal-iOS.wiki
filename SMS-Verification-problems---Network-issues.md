@@ -23,9 +23,6 @@
 - Comcast in DC, no SMS, no phone call. Registration page in app doesn't come back up to try again.
 - Verizon in CO, receive SMS and phone calls but codes will not go through to verify registration
 
-## Egypt
-- Vodafone - no SMS (or phone calls).
-
 ## Netherlands
 - Able to call from a T-Mobile Iphone to a KPN Iphone5, but unable to call from KPN to T-mobile. KPN phone gives warning "Nummer niet gerigistreerd bij Signal of R..."
 

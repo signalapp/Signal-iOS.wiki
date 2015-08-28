@@ -25,6 +25,7 @@
 
 ## Netherlands
 - Able to call from a T-Mobile Iphone to a KPN Iphone5, but unable to call from KPN to T-mobile. KPN phone gives warning "Nummer niet gerigistreerd bij Signal of R..."
+- Invalid mobile number (does not support E.164 format) for Faroe Islands using Føroya Tele
 
 ## Oman ##
 - Oman Mobile - no calls or phone calls

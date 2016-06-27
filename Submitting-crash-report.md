@@ -1,0 +1,14 @@
+Crash reports contain valuable information about application state that help us fix crashing bugs in Signal.
+
+Submitting a crash report directly to us can be helpful when you have disabled automated crash reporting. Sometimes even if you are automatically reporting crashes it can be hard to correlate the behavior you are experiencing with the particular crash that caused the behavior. For these reasons, you should accompany any bug report about crashing with the corresponding crash report.
+
+## To submit your crash report
+
+1. On your phone, open the Settings App
+2. Go to Privacy, then Diagnostics & Usage
+3. Select Diagnostics & Usage Data
+4. Locate the log for the crashed app. Crash logs will be named in the format: Signal-(DateTime).ips
+5. Select the desired log. Then, using the text selection UI select the entire text of the log. Once the text is selected, tap Copy
+6. Paste the copied text into an email to support@whispersystems.org with the subject "iOS Crash Log: &lt;Github Issue Reference&gt;"
+  * **Example subject:** iOS Crash Log: Crash on launch #111
+  * **Example subject:** iOS Crash Log: Crash when sending video #222

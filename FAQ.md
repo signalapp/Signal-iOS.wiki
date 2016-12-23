@@ -14,13 +14,12 @@ Signal uses the [RedPhone protocol](https://github.com/WhisperSystems/RedPhone/w
 
 Absolutely not, and no one else can either. Everything in Signal is always end-to-end encrypted. There are no exceptions.
 
-## Can I verify my contact’s key?
+## Can I verify the safety number?
 
-Yes. You can tap and hold on a contact's name in the conversation view to see advanced identity verification options. Support for automatic verification using scanned QR codes is available in this section, and full fingerprints are also displayed for manual verification purposes.
+Yes. You can tap on a contact's name in the conversation view to see advanced identity verification options. Support for automatic verification using scanned QR codes is available in this section, and the full safety number is also displayed for manual verification purposes.
 
-Additionally, Signal provides a shortcut to quickly copy your fingerprint so that it can be included in an email, message, or Tweet. Simply go to the Privacy section in the Settings menu and tap on the fingerprint to add it to your clipboard.
+Additionally, Signal provides a shortcut to quickly copy your fingerprint so that it can be included in an email, message, or Tweet. Simply tap on the share icon in the top right corner and choose to copy or share directly through another app.
 
-![Key Verification UI](http://cl.ly/ZtQQ/en-US-iPhone6Plus-10-FingerprintView-portrait.png)
 
 ## Who sees what?
 

@@ -18,7 +18,7 @@ Absolutely not, and no one else can either. Everything in Signal is always end-t
 
 Yes. You can tap on a contact's name in the conversation view to see advanced identity verification options. Support for automatic verification using scanned QR codes is available in this section, and the full safety number is also displayed for manual verification purposes.
 
-Additionally, Signal provides a shortcut to quickly copy your fingerprint so that it can be included in an email, message, or Tweet. Simply tap on the share icon in the top right corner and choose to copy or share directly through another app.
+Additionally, Signal provides a shortcut to quickly copy your safety number so that it can be included in an email, message, or Tweet. Simply tap on the share icon in the top right corner and choose to copy or share directly through another app.
 
 
 ## Who sees what?

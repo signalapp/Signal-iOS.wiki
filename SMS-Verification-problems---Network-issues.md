@@ -30,7 +30,7 @@
 
 ## Oman ##
 - Oman Mobile - no calls or phone calls
-- Nawras - connection to registration server times out
+- Ooredoo - connection to registration server times out
 
 ## India
 - AirTel - No activation SMS, calls work fine.

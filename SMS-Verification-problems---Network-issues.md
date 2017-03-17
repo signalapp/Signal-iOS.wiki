@@ -5,14 +5,14 @@
 
 # SMS not getting delivered
 
-##Austria
+## Austria
 - Drei (Three AT)
 
-##Belgium
+## Belgium
 - [ELLO](http://www.ello-mobile.be/fr.aspx)
 - Telenet
 
-##Brazil
+## Brazil
 - No SMS or phone calls.
 
 ## US
@@ -28,7 +28,7 @@
 - Invalid mobile number (does not support E.164 format) for Faroe Islands using Føroya Tele
 - [Resolved] v.2.6.5 on iOS 10.1.1: no SMS but code from call now works. Thank you. // T-Mobile: SMS never arrives. Call received but entering code only results in infinite spinner. v2.6.0 on iOS 10.0.2. Tried repeatedly on different dates. Various reinstalls too.
 
-## Oman ##
+## Oman
 - Oman Mobile - no calls or phone calls
 - Ooredoo - connection to registration server times out
 

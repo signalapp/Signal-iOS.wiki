@@ -14,7 +14,6 @@ From your testing account you can communicate with your regular Signal account. 
 
 ## Known limitations 
 
-Per Apple's security policy, you will not be able to receive push notifications on your development build. This means these features won't work:
+Per Apple's security policy, you will not be able to receive push notifications on your development build. This means this means you will not be notified of incoming calls or messages if your phone is locked, or if Signal is not the foreground app.
 
-- Cannot receive notifications while phone is locked or app is backgrounded
-- Cannot receive incoming calls (outgoing calls should work)
+You should be able to receive messages and place and receive calls if Signal is running in the foreground.

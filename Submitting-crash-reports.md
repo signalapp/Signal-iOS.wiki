@@ -12,3 +12,5 @@ Submitting a crash report directly to us can be helpful when you have disabled a
 6. Paste the copied text into an email to support@whispersystems.org with the subject "iOS Crash Log: &lt;Github Issue Reference&gt;"
   * **Example subject:** iOS Crash Log: Crash on launch #111
   * **Example subject:** iOS Crash Log: Crash when sending video #222
+
+**selection pro-tip** Dragging all the way to the bottom can take a *long* time. If you use two hands, you can long-press-to-select with your first hand, then while holding your first hand, scroll with your other hand to make the process much faster.

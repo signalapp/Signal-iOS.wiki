@@ -5,6 +5,9 @@
 
 # SMS not getting delivered
 
+## Albania
+- Telekom - no SMS or phone calls.
+
 ## Austria
 - Drei (Three AT)
 

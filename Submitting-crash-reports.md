@@ -4,6 +4,20 @@ Submitting a crash report directly to us can be helpful when you have disabled a
 
 ## To submit your crash report
 
+### iOS11
+
+1. On your phone, open the Settings App
+2. Go to Privacy, then Analytics
+3. Select Analytics Data
+4. Locate the log for the crashed app. Crash logs will be named in the format: Signal-(DateTime).ips
+5. Select the desired log.
+6. Tap the top-right share button, and send the crash repot to support@whispersystems.org with the subject "iOS Crash Log: &lt;Github Issue Reference&gt;"
+  * **Example subject:** iOS Crash Log: Crash on launch #111
+  * **Example subject:** iOS Crash Log: Crash when sending video #222
+
+
+### iOS10 or older
+
 1. On your phone, open the Settings App
 2. Go to Privacy, then Analytics
 3. Select Analytics Data

@@ -7,11 +7,10 @@ Submitting a crash report directly to us can be helpful when you have disabled a
 ### iOS11
 
 1. On your phone, open the Settings App
-2. Go to Privacy, then Analytics
-3. Select Analytics Data
-4. Locate the log for the crashed app. Crash logs will be named in the format: Signal-(DateTime).ips
-5. Select the desired log.
-6. Tap the top-right share button, and send the crash repot to support@whispersystems.org with the subject "iOS Crash Log: &lt;Github Issue Reference&gt;"
+2. Go to Privacy > Analytics > Analytics Data
+3. Locate the log for the crashed app. Crash logs will be named in the format: `Signal-(time of crash).ips`
+4. Select the desired log.
+5. Tap the share button in the nav bar, and email the crash repot to support@whispersystems.org with the subject "iOS Crash Log: &lt;Github Issue Reference&gt;"
   * **Example subject:** iOS Crash Log: Crash on launch #111
   * **Example subject:** iOS Crash Log: Crash when sending video #222
 
@@ -21,7 +20,7 @@ Submitting a crash report directly to us can be helpful when you have disabled a
 1. On your phone, open the Settings App
 2. Go to Privacy, then Analytics
 3. Select Analytics Data
-4. Locate the log for the crashed app. Crash logs will be named in the format: Signal-(DateTime).ips
+4. Locate the log for the crashed app. Crash logs will be named in the format: Signal-(time of crash).ips
 5. Select the desired log. Then, using the text selection UI select the entire text of the log. Once the text is selected, tap Copy. **selection pro-tip:** Dragging all the way to the bottom can take a *long* time. If you use two hands, you can long-press-to-select with your first hand, then while holding your first hand, scroll with your other hand to make the process much faster.
 6. Paste the copied text into an email to support@whispersystems.org with the subject "iOS Crash Log: &lt;Github Issue Reference&gt;"
   * **Example subject:** iOS Crash Log: Crash on launch #111

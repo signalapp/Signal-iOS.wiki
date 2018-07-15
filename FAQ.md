@@ -1,14 +1,16 @@
+_see also [iPhone FAQ](https://support.signal.org/hc/en-us/sections/202686027-iPhone-FAQ) in our [Support Center](https://support.signal.org/)._
+
 ## How are my text messages encrypted?
 
-Signal uses [Curve25519](https://en.wikipedia.org/wiki/Curve25519), [AES-256](https://en.wikipedia.org/wiki/Advanced_Encryption_Standard) and [HMAC-SHA256](https://en.wikipedia.org/wiki/Hash-based_message_authentication_code) when handling messages. The security of these algorithms has been tested over many years of use in hundreds of different applications. Messages sent via Signal are [end-to-end encrypted](https://en.wikipedia.org/wiki/End-to-end_encryption), which means that they can only be read by you and your intended recipients.
+Signal uses [Curve25519](https://en.wikipedia.org/wiki/Curve25519), [AES-256](https://en.wikipedia.org/wiki/Advanced_Encryption_Standard) and [HMAC-SHA256](https://en.wikipedia.org/wiki/Hash-based_message_authentication_code). The security of these algorithms has been tested over many years of use in hundreds of different applications. Signal messages and calls are [end-to-end encrypted](https://en.wikipedia.org/wiki/End-to-end_encryption), which means that they can only be read or heard by your intended recipients. We make it easy for you to verify that you are communicating with the right people and that no man in the middle attack has occurred.
 
-The [Axolotl](https://github.com/trevp/axolotl/wiki) ratchet in Signal is the most advanced cryptographic ratchet available. Axolotl ensures that new AES keys are used for every single message, and it provides Signal with both [forward secrecy and future secrecy](https://www.whispersystems.org/blog/advanced-ratcheting/) properties. Signal's protocol suite also features [enhanced deniability properties](https://whispersystems.org/blog/simplifying-otr-deniability/) that improve on those provided by [OTR](https://otr.cypherpunks.ca/), except unlike OTR all of these features work well in an [asynchronous mobile environment](https://whispersystems.org/blog/asynchronous-security/).
+The Signal Protocol is the most advanced [cryptographic ratchet](https://signal.org/blog/advanced-ratcheting/) available. It ensures that new AES keys are used for every single message, and it provides Signal with both [forward secrecy and future secrecy](https://signal.org/blog/advanced-ratcheting/) properties. The Signal Protocol also features [enhanced deniability properties](https://signal.org/blog/simplifying-otr-deniability/) that improve on those provided by [OTR](https://otr.cypherpunks.ca/), except unlike OTR all of these features work well in an [asynchronous mobile environment](https://signal.org/blog/asynchronous-security/).
 
-We believe that the Axolotl and TextSecure protocols in Signal represent the current state of the art in secure messaging. 
+We believe that the Signal Protocol represents the current state of the art in secure messaging. 
 
 ## How are my voice calls encrypted?
 
-Signal uses the [RedPhone protocol](https://github.com/WhisperSystems/RedPhone/wiki/Encryption-Protocols), which is based on [ZRTP](http://en.wikipedia.org/wiki/ZRTP) and [SRTP](http://en.wikipedia.org/wiki/Secure_Real-time_Transport_Protocol). The impenetrable strength of ZRTP and the RedPhone protocol were both specifically cited in [internal NSA documents](http://www.spiegel.de/international/germany/inside-the-nsa-s-war-on-internet-security-a-1010361.html) as being "catastrophic" to their surveillance efforts.
+The “signaling” messages used to set up Signal voice/video calls (offer/answer SDPs, ICE candidates, etc.) are transmitted over the normal Signal Protocol messaging channel, which binds the security of the call to that existing secure channel.
 
 ## Can Open Whisper Systems see my text messages or listen to my phone calls?
 
@@ -29,11 +31,11 @@ Phone calls, messages, and attachments are only visible to you and the other peo
 
 * Because your phone will be connecting to Signal's servers, your cellular carrier can determine whether or not you are using the service. However, your carrier cannot gather any information about the individuals or groups with whom you are communicating.
 * Apple's push notification service can theoretically gather metadata about when you are receiving phone calls and messages, but Apple does not have access to any information about their origin or contents.
-* Remember, anyone who has your number in their address book can see whether or not you have signed up for the service. You can register using any valid phone number. Please keep this in mind if using encrypted communications has the potential to get you in trouble. You can read more about the state of private contact discovery [here](https://whispersystems.org/blog/contact-discovery/).
+* Remember, anyone who has your number in their address book can see whether or not you have signed up for the service. You can register using any valid phone number. Please keep this in mind if using encrypted communications has the potential to get you in trouble. You can read more about the state of private contact discovery [here](https://signal.org/blog/contact-discovery/).
 
 ## Are group chats encrypted?
 
-Yes. Group conversations are encrypted too. An in-depth explanation of this process is available on [our blog](https://whispersystems.org/blog/private-groups/).
+Yes. Group conversations are encrypted too. An in-depth explanation of this process is available on [our blog](https://signal.org/blog/private-groups/).
 
 ## Is the data on my device encrypted too?
 
@@ -49,4 +51,4 @@ No, unfortunately that's not possible. Signal uses APIs that were first introduc
 
 ## I don't get an SMS verification code, what should I do?
 
-We take verification issues seriously and we are doing our best to make sure Signal works well no matter where you live. Please let us know on the [wiki](https://github.com/WhisperSystems/Signal-iOS/wiki/SMS-Verification-problems---Network-issues) so that we can investigate.
+We take verification issues seriously and we are doing our best to make sure Signal works well no matter where you live. Please let us know on the [wiki](https://github.com/signalapp/Signal-iOS/wiki/SMS-Verification-problems---Network-issues) so that we can investigate.

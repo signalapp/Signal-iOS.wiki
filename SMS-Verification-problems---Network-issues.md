@@ -11,6 +11,9 @@
 ## Austria
 - Drei (Three AT)
 
+## Belarus
+- No verification SMS or phone calls.
+
 ## Belgium
 - [ELLO](http://www.ello-mobile.be/fr.aspx)
 - Telenet

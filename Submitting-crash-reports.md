@@ -4,7 +4,7 @@ Submitting a crash report directly to us can be helpful when you have disabled a
 
 ## To submit your crash report
 
-### iOS11
+### iOS11+
 
 1. On your phone, open the Settings App
 2. Go to Privacy > Analytics > Analytics Data

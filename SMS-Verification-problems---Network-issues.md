@@ -39,8 +39,7 @@
 - Ooredoo - connection to registration server times out
 
 ## India
-- AirTel - No activation SMS, calls work fine.
-- Idea - No activation SMS, calls work fine.
+- Idea - No activation SMS, calls work fine. ([already fixed?](https://community.signalusers.org/t/registering-in-india-airtel/4684/12))
 
 ## Slovakia
 - o2 - no SMS or phone calls.

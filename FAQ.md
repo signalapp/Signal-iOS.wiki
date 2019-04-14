@@ -1,4 +1,4 @@
-_see also [iPhone FAQ](https://support.signal.org/hc/en-us/sections/202686027-iPhone-FAQ) in our [Support Center](https://support.signal.org/)._
+_For more FAQ see also the [Signal Support Center](https://support.signal.org/)._
 
 ## How are my text messages encrypted?
 

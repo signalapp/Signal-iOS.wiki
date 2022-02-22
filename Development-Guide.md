@@ -6,7 +6,7 @@ Take a look at [BUILDING.md](https://github.com/WhisperSystems/Signal-iOS/blob/m
 
 Most features will require you to register a Signal account. **Do not re-register your existing Signal phone number** as this will invalidate your existing account. 
 
-Instead, you will need to get a phone number you can use for testing. [Google Voice](https://www.google.com/voice/b/0) works great, as do other free phone providers. SMS is easiest, but you can also use a landline to verify via audio code.
+Instead, you will need to get a phone number you can use for testing. [Google Voice](https://voice.google.com/) works great, as do other free phone providers. SMS is easiest, but you can also use a landline to verify via audio code.
 
 ## Testing interactions with other Signal users
 

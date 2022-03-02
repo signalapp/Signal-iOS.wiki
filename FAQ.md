@@ -47,4 +47,4 @@ While no messaging solution can keep you perfectly safe in the event of a full d
 
 ## I don't get an SMS verification code, what should I do?
 
-We take verification issues seriously and we are doing our best to make sure Signal works well no matter where you live. Please let us know on the [wiki](https://github.com/signalapp/Signal-iOS/wiki/SMS-Verification-problems---Network-issues) so that we can investigate.
+We take verification issues seriously and we are doing our best to make sure Signal works well no matter where you live. Please reach out to <support@signal.org>.
